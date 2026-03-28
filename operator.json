@@ -1,0 +1,7 @@
+{
+  "description": "Compute log2 of values",
+  "language": "r",
+  "name": "log2_operator",
+  "org": "tercen",
+  "version": "v1.0.0"
+}
